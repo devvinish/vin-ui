@@ -47,7 +47,7 @@ The header, sidebar and footer are WordPress synced patterns (`python3 wp/publis
 
 ## Releases
 
-`.github/workflows/release.yml` runs on a `v*` tag (matching `packages/cli/package.json`) or by hand. It runs CI and publishes `@vinish/ui` to npm with provenance (secret `NPM_TOKEN`). The site is deployed with `npm run deploy`, not from CI.
+`.github/workflows/release.yml` runs on a `v*` tag (matching `packages/cli/package.json`) or by hand. It runs CI and publishes `@vinish/ui` to npm with provenance when the `NPM_TOKEN` secret is set; without it the publish step is skipped and you run `npm publish -w @vinish/ui --access public` yourself. The site is deployed with `npm run deploy`, not from CI.
 
 The CLI downloads each style's CSS from `https://vinish.dev/ui/v1/<style>.css`, so style changes reach CLI users after a site deploy, without a new npm version.
 

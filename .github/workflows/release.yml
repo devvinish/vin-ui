@@ -6,8 +6,10 @@ name: Release
 # The site is not deployed from here: `npm run deploy` runs on the maintainer's machine, because it
 # keeps the earlier /ui/_astro files the published WordPress pages use (workers/site/kept/).
 #
-# Repository secret needed:
-#   NPM_TOKEN              an npm automation token that can publish @vinish/ui
+# Repository secret (optional):
+#   NPM_TOKEN              an npm automation token that can publish @vinish/ui.
+#                          Without it the publish step is skipped (green), and you run
+#                          `npm publish -w @vinish/ui --access public` yourself.
 
 on:
   push:
@@ -53,6 +55,7 @@ jobs:
         run: |
           v=$(node -p "require('./package.json').version")
           if npm view "@vinish/ui@$v" version >/dev/null 2>&1; then echo "@vinish/ui@$v is already on npm"; exit 0; fi
+          if [ -z "$NODE_AUTH_TOKEN" ]; then echo "::notice::No NPM_TOKEN secret, so @vinish/ui@$v was not published. Run: npm publish -w @vinish/ui --access public"; exit 0; fi
           npm publish --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
