@@ -14,7 +14,7 @@ Copy them into your project with one command and own the code. MIT licensed.
 
 <br>
 
-<img src=".github/assets/vinui-styles.png" alt="The same VinUI sign-up form, stats card and switches shown in all 9 styles: Precision, Tonal, Bento, Tactile, Clay, Editorial, Terminal and Paper, in light and dark mode" width="100%">
+<img src=".github/assets/vinui-styles.png" alt="The same VinUI sign-up form, stats card and switches shown in all 9 styles: Precision, Tonal, Bento, Tactile, Editorial, Clay, Paper, Terminal and Glass, in light and dark mode" width="100%">
 
 </div>
 
@@ -97,7 +97,7 @@ See live examples in the [component gallery](https://vinish.dev/ui/components), 
 
 - Text meets WCAG AA contrast (4.5:1) in every style, in light and dark.
 - Every interactive part works with the keyboard and shows a clear focus ring.
-- Every component is checked with axe (WCAG 2.2 AA) and screenshot-tested in all 16 style and mode combinations: about 1,400 automated tests.
+- Every component is checked with axe (WCAG 2.2 AA) and screenshot-tested in all 18 style and mode combinations: about 1,550 automated tests.
 
 ## For AI coding tools
 
