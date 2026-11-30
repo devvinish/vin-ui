@@ -1,5 +1,5 @@
 /**
- * VinUI styles: the single source of truth for all 8 styles.
+ * VinUI styles: the single source of truth for all 9 styles.
  *
  * Each style is plain data:
  *   - meta (name, description, tags) used by the docs site and the CLI
@@ -34,6 +34,19 @@ export const COMPONENTS = ["button", "badge", "card", "input", "checkbox", "swit
 const accent = "var(--vin-accent)";
 const onAccent = "var(--vin-accent-fg)";
 const mix = (pct, other) => `color-mix(in srgb, var(--vin-accent) ${pct}%, ${other})`;
+
+/** Glass: soft colour blobs from the accent (plus a pink and a cyan shift of it), at the given strength. */
+const blob = (color, pct, at, size) => `radial-gradient(${size} at ${at}, color-mix(in srgb, ${color} ${pct}%, transparent), transparent 70%)`;
+const glassBlobs = (pct) => [
+  blob("var(--vin-accent)", pct, "14% 18%", "42% 52%"),
+  blob("color-mix(in oklch, var(--vin-accent), #ff4f9a 55%)", pct, "86% 12%", "38% 46%"),
+  blob("color-mix(in oklch, var(--vin-accent), #22c3ff 55%)", pct, "72% 90%", "46% 54%"),
+  blob("color-mix(in oklch, var(--vin-accent), #ffb547 50%)", Math.round(pct * .7), "8% 96%", "40% 46%"),
+].join(", ");
+/** Glass: the surfaces that frost what's behind them. */
+const GLASS_PANELS = ".vin-card, .vin-dialog, .vin-menu, .vin-popover, .vin-select__content, .vin-command, .vin-toast, .vin-nav-menu__panel, .vin-chart__tooltip, .vin-alert, .vin-menubar, .vin-table-wrap, .vin-code-block, .vin-questionnaire, .vin-item-group, .vin-message-scroller--outline, .vin-accordion--outline, .vin-sidebar-layout, .vin-resizable, .vin-scroll-area, .vin-attachment, .vin-marker__preview";
+/** Glass: floating layers get a second coat of frosting so text on top stays readable over anything. */
+const GLASS_OVERLAYS = ".vin-dialog, .vin-menu, .vin-popover, .vin-select__content, .vin-command, .vin-toast, .vin-nav-menu__panel, .vin-chart__tooltip";
 
 export const STYLES = [
   /* 1 ─────────────────────────────────────────────────────────────── */
@@ -1035,6 +1048,66 @@ export const STYLES = [
       "navigation-menu": "",
       menubar: "",
       sidebar: "",
+    },
+  },
+  /* 9 ─────────────────────────────────────────────────────────────── */
+  {
+    id: "glass",
+    name: "Glass",
+    short: "Frosted, see-through, luminous",
+    description: "Frosted glass panels float over a soft colour background made from your accent. Bright edges, gentle depth and blur. Set --vin-glass-bg to use your own background.",
+    tags: ["landing pages", "media apps", "dashboards"],
+    fonts: ["Inter:wght@400;500;600;700"],
+    light: {
+      font: '"Inter", system-ui, sans-serif',
+      // The background the glass blurs: colour blobs made from the accent, or the user's own --vin-glass-bg.
+      stage: mix(8, "#eef0f6"), "stage-img": `var(--vin-glass-bg, ${glassBlobs(78)})`,
+      surface: "rgb(255 255 255 / .46)", fg: "#12131a", muted: "#4a4e5e", border: "rgb(255 255 255 / .75)",
+      "primary-bg": `linear-gradient(180deg, ${mix(80, "#fff")}, ${accent})`, "primary-fg": onAccent,
+      secondary: "rgb(255 255 255 / .5)", "secondary-fg": "#12131a",
+      danger: "#c0283a", success: "#13794a", warning: "#a65400", "input-bg": "rgb(255 255 255 / .55)", track: "rgb(18 20 40 / .13)",
+      radius: "12px", "radius-lg": "22px", pill: "999px", bw: "1px", "btn-border": "rgb(255 255 255 / .35)",
+      shadow: `inset 0 1px 0 rgb(255 255 255 / .45), 0 6px 16px -6px ${mix(70, "transparent")}`,
+      "shadow-soft": "inset 0 1px 0 rgb(255 255 255 / .8), 0 2px 10px -2px rgb(20 24 60 / .1)",
+      "shadow-lg": "inset 0 1px 0 rgb(255 255 255 / .9), 0 12px 40px -12px rgb(20 24 60 / .3)",
+      "input-shadow": "inset 0 1px 2px rgb(20 24 60 / .08)",
+      "outline-shadow": "inset 0 1px 0 rgb(255 255 255 / .8), 0 1px 4px rgb(20 24 60 / .1)",
+      weight: "500", "title-weight": "600",
+      focus: "0 0 0 2px rgb(255 255 255 / .92), 0 0 0 4px var(--vin-accent-text)", ease: "cubic-bezier(.2, .8, .2, 1)",
+    },
+    dark: {
+      stage: mix(6, "#0a0b11"), "stage-img": `var(--vin-glass-bg, ${glassBlobs(58)})`,
+      surface: "rgb(30 32 46 / .5)", fg: "#f2f3f8", muted: "#aeb2c2", border: "rgb(255 255 255 / .13)",
+      secondary: "rgb(255 255 255 / .09)", "secondary-fg": "#f2f3f8", "input-bg": "rgb(8 9 16 / .35)", track: "rgb(255 255 255 / .14)",
+      "btn-border": "rgb(255 255 255 / .18)",
+      "shadow-soft": "inset 0 1px 0 rgb(255 255 255 / .07), 0 2px 10px -2px rgb(0 0 0 / .35)",
+      "shadow-lg": "inset 0 1px 0 rgb(255 255 255 / .1), 0 16px 44px -12px rgb(0 0 0 / .7)",
+      "input-shadow": "inset 0 1px 2px rgb(0 0 0 / .3)",
+      "outline-shadow": "inset 0 1px 0 rgb(255 255 255 / .08), 0 1px 4px rgb(0 0 0 / .3)",
+      focus: "0 0 0 2px #171926, 0 0 0 4px var(--vin-accent-text)",
+    },
+    tweaks: {
+      ...Object.fromEntries(COMPONENTS.map((c) => [c, ""])),
+      // One continuous background, pinned to the window: small example stages each show their part of it.
+      card: `
+&.vin-stage, & .vin-stage { background-size: 100vw 100vh; background-position: 0 0; background-attachment: fixed; }
+& :is(${GLASS_PANELS}) { -webkit-backdrop-filter: blur(20px) saturate(170%); backdrop-filter: blur(20px) saturate(170%); }
+& :is(${GLASS_OVERLAYS}) { background-image: linear-gradient(var(--vin-surface) 0 0); }
+& .vin-card { box-shadow: var(--vin-shadow-lg); }`,
+      // Fields and checkable controls get a visible edge on the white glass.
+      input: `
+& :is(.vin-input, .vin-checkbox, .vin-radio) { border-color: color-mix(in srgb, var(--vin-fg) 24%, transparent); }`,
+      button: `
+& .vin-btn--outline, & .vin-btn--secondary { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }`,
+      // Knobs and thumbs stay solid, like real glass controls.
+      switch: `
+& .vin-switch::before { background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / .25); }`,
+      slider: `
+& .vin-slider::-webkit-slider-thumb { background: #fff; }
+& .vin-slider::-moz-range-thumb { background: #fff; }
+& .vin-range__thumb { background: #fff; }`,
+      tabs: `
+& .vin-tabs__tab[aria-selected="true"] { background-image: linear-gradient(var(--vin-surface) 0 0); }`,
     },
   },
 ];

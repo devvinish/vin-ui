@@ -7,7 +7,7 @@ How the repository is laid out, and how the website and npm package are built an
 | Path | What it is |
 | --- | --- |
 | `spec/` | Component API specs: the single source of truth |
-| `packages/styles` | The 8 styles as data, the CSS generator, `vinui.css` |
+| `packages/styles` | The 9 styles as data, the CSS generator, `vinui.css` |
 | `packages/theme` | Theme engine: apply, save, export/import `vin-theme.json`, share links, contrast-safe accent text |
 | `packages/html` | Copy-paste HTML snippets and `vinui.js` |
 | `packages/react` | React components and their examples |
@@ -53,4 +53,4 @@ The CLI downloads each style's CSS from `https://vinish.dev/ui/v1/<style>.css`, 
 
 ## README image
 
-`.github/assets/vinui-styles.png` is the landing-page demo in all 8 styles, screenshotted from the live site and tiled into one image. Retake it when a style's look changes.
+`.github/assets/vinui-styles.png` is the landing-page demo in all 9 styles, screenshotted from the live site and tiled into one image. Retake it when a style's look changes.

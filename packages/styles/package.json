@@ -2,7 +2,7 @@
   "name": "@vinui/styles",
   "version": "0.1.0",
   "private": true,
-  "description": "VinUI styles: 8 styles as data, compiled to CSS.",
+  "description": "VinUI styles: 9 styles as data, compiled to CSS.",
   "license": "MIT",
   "type": "module",
   "exports": {

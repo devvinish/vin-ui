@@ -2,7 +2,7 @@
 /*
  * VinUI · Button (Vue)
  * API: spec/button.json. Styling comes from @vinui/styles (the vin-btn classes),
- * so this file is the same for all 8 styles. Pass href to render a link.
+ * so this file is the same for all 9 styles. Pass href to render a link.
  */
 import { computed, useAttrs } from "vue";
 

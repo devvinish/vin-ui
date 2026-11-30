@@ -4,7 +4,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { STYLE_IDS } from "@vinui/styles";
 
 /*
- * The style contract, checked: every component, in all 8 styles, light and dark, HTML and React.
+ * The style contract, checked: every component, in all 9 styles, light and dark, HTML and React.
  * Each run: HTML/React parity + axe (WCAG 2.2 AA) + a screenshot.
  */
 const specDir = new URL("../../spec/", import.meta.url);

@@ -234,6 +234,8 @@ kbd.k { font-size: 11px; padding: 2px 5px; border: 1px solid var(--border); bord
   :root:not([data-vin-mode="light"]) .astro-code span[style*="--shiki-dark:#6A737D"] { color: #8b949e !important; }
 }
 :root[data-vin-mode="dark"] .astro-code span[style*="--shiki-dark:#6A737D"] { color: #8b949e !important; }
+/* CSS properties: github-light orange is 3.4:1 on white, too faint for AA */
+.astro-code span[style*="--shiki-light:#E36209"] { color: #b54708; }
 
 .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
 table.api { width: 100%; border-collapse: collapse; font-size: 13.5px; }
@@ -287,7 +289,7 @@ a.comp-card:hover { border-color: var(--border-strong); transform: translateY(-2
 .demo-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 12px; border-bottom: 1px solid var(--border); font: 12px var(--mono); color: var(--muted); flex-wrap: wrap; }
 .demo .vin-stage { padding: 28px 24px; display: flex; justify-content: center; }
 .style-strip { display: flex; flex-wrap: wrap; gap: 6px; }
-.style-strip button { height: 30px; padding: 0 12px; font: 500 12.5px var(--sans); color: var(--fg-2); background: var(--panel); border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
+.style-strip button { height: 30px; padding: 0 10px; font: 500 12.5px var(--sans); color: var(--fg-2); background: var(--panel); border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
 .style-strip button[aria-pressed="true"] { color: var(--bg); background: var(--fg); border-color: var(--fg); }
 .section { padding: 72px 0; border-bottom: 1px solid var(--border); }
 .section h2 { margin: 10px 0 10px; font: 650 clamp(26px, 3.2vw, 36px)/1.1 var(--display); letter-spacing: -.03em; }

@@ -3,7 +3,7 @@ import * as React from "react";
 /*
  * VinUI · Badge (React)
  * API: spec/badge.json. Styling comes from @vinui/styles (the vin-badge classes),
- * so this file is the same for all 8 styles.
+ * so this file is the same for all 9 styles.
  */
 
 export type BadgeVariant = "neutral" | "primary" | "success" | "warning" | "danger" | "outline";

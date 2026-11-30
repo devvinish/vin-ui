@@ -1,6 +1,6 @@
 # @vinish/ui
 
-The VinUI command line tool. VinUI is a free, MIT-licensed component library in 8 styles (Precision, Tactile, Clay, Tonal, Editorial, Terminal, Paper, Bento), any accent colour, light and dark, for HTML, React, Vue and Svelte.
+The VinUI command line tool. VinUI is a free, MIT-licensed component library in 9 styles (Precision, Tactile, Clay, Tonal, Editorial, Terminal, Paper, Bento, Glass), any accent colour, light and dark, for HTML, React, Vue and Svelte.
 
 Docs: https://vinish.dev/ui
 

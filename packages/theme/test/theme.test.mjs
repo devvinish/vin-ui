@@ -64,7 +64,7 @@ test("import gives clear errors and warnings", () => {
   assert.throws(() => parseTheme("not json"), /not valid JSON/);
   assert.throws(() => parseTheme('{"style":"clay"}'), /missing "vinTheme"/);
   assert.throws(() => parseTheme('{"vinTheme":99}'), /newer VinUI/);
-  const { theme, warnings } = parseTheme('{"vinTheme":1,"style":"glass","accent":"blue"}');
+  const { theme, warnings } = parseTheme('{"vinTheme":1,"style":"aurora","accent":"blue"}');
   assert.equal(theme.style, DEFAULT_THEME.style);
   assert.equal(warnings.length, 2);
 });
@@ -102,5 +102,5 @@ test("helpers", () => {
   assert.equal(normalizeHex("ABC"), "#aabbcc");
   assert.equal(normalizeHex("#12345"), null);
   assert.equal(diffFromDefault({ style: DEFAULT_THEME.style }).style, undefined);
-  assert.equal(OPTIONS.style.values.length, 8);
+  assert.equal(OPTIONS.style.values.length, 9);
 });

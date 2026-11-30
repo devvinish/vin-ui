@@ -2,7 +2,7 @@
 /*
  * Builds everything machines read, from the same sources as the website:
  *   r/index.json                     every component, its category and frameworks
- *   r/styles.json                    the 8 styles
+ *   r/styles.json                    the 9 styles
  *   r/{framework}/{name}.json        code + examples + props for the CLI (components and blocks)
  *   v1/{style}.css, v1/vinui.css     versioned CSS for plain-HTML users (one <link>)
  *   v1/vinui.js                      the small behaviour script for plain HTML
@@ -165,7 +165,7 @@ function llms(index, styles, full, specs) {
   const lines = [
     "# VinUI",
     "",
-    "> Free, MIT-licensed UI components in 8 styles, for HTML, React, Vue and Svelte. Any accent colour, light and dark. The code is copied into your project, so you own it.",
+    "> Free, MIT-licensed UI components in 9 styles, for HTML, React, Vue and Svelte. Any accent colour, light and dark. The code is copied into your project, so you own it.",
     "",
     "Install: `npx @vinish/ui init` then `npx @vinish/ui add <name>`. Plain HTML: `<link rel=\"stylesheet\" href=\"https://vinish.dev/ui/v1/<style>.css\">` plus the style's Google Fonts link (shown on each style's page; the CLI's vin.css imports them itself), put `data-vin-style=\"<style>\"` on <html>, copy the HTML from the docs, and add `<script src=\"https://vinish.dev/ui/v1/vinui.js\" defer></script>` for interactive components.",
     "Theme: `--vin-accent` (any colour) and data attributes on <html>: data-vin-style, data-vin-mode (light|dark), data-vin-radius, data-vin-density.",

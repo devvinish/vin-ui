@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /*
  * VinUI · Badge (Vue). API: spec/badge.json.
- * Styling comes from @vinui/styles (the vin-badge classes), so this file is the same for all 8 styles.
+ * Styling comes from @vinui/styles (the vin-badge classes), so this file is the same for all 9 styles.
  */
 import { computed } from "vue";
 

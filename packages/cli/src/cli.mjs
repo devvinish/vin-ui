@@ -15,7 +15,7 @@ import {
 } from "./core.mjs";
 import { normalizeTheme, normalizeHex, OPTIONS, ACCENTS, parseTheme } from "./theme.mjs";
 
-const VERSION = "0.1.1";
+const VERSION = "0.1.2";
 const exists = (p) => access(p).then(() => true, () => false);
 
 /** Tiny argv parser: --flag value, --flag=value, --bool, -y, positionals. */
@@ -53,7 +53,7 @@ async function choose(rl, question, values, fallback) {
   }
 }
 
-export const HELP = `${bold("VinUI")} ${VERSION}: components in 8 styles, in your accent colour.
+export const HELP = `${bold("VinUI")} ${VERSION}: components in 9 styles, in your accent colour.
 
 ${bold("Usage")}  npx @vinish/ui <command> [options]
 

@@ -11,7 +11,7 @@ import Search from "../components/Search.astro";
 import { href } from "../lib/site";
 
 export interface Props { title: string; seoTitle?: string; description?: string; current?: string; hasSidebar?: boolean; jsonLd?: object }
-const { title, seoTitle, description = "VinUI is a free, open-source UI component library for HTML, React, Vue and Svelte: accessible components, blocks and charts in 8 styles and any accent colour.", current, hasSidebar = false, jsonLd } = Astro.props;
+const { title, seoTitle, description = "VinUI is a free, open-source UI component library for HTML, React, Vue and Svelte: accessible components, blocks and charts in 9 styles and any accent colour.", current, hasSidebar = false, jsonLd } = Astro.props;
 const fullTitle = seoTitle ?? (title === "VinUI" ? "VinUI: Free UI Component Library for HTML, React, Vue & Svelte" : `${title} · VinUI`);
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const { vars } = themeToAttributes(DEFAULT_THEME);

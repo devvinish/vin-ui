@@ -1,7 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
 /**
- * Visual + accessibility tests for every component fixture, in all 8 styles × light/dark.
+ * Visual + accessibility tests for every component fixture, in all 9 styles × light/dark.
  * Run `npm run build` first; Playwright serves apps/docs/dist.
  * Baselines are per platform (fonts render differently on macOS and Linux), so CI keeps its own.
  */

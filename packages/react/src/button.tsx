@@ -8,7 +8,7 @@ const isDev = () => (globalThis as { process?: { env?: { NODE_ENV?: string } } }
 /*
  * VinUI · Button (React)
  * API: spec/button.json. Styling comes from @vinui/styles (the vin-btn classes),
- * so this file is the same for all 8 styles.
+ * so this file is the same for all 9 styles.
  */
 
 export type ButtonVariant = "primary" | "secondary" | "outline" | "ghost" | "danger";

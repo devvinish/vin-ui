@@ -1,4 +1,4 @@
-// Writes dist/vinui.css (all 8 styles), dist/styles/<id>.css (one style each) and dist/styles.json.
+// Writes dist/vinui.css (all 9 styles), dist/styles/<id>.css (one style each) and dist/styles.json.
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";

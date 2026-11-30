@@ -2,7 +2,7 @@
 
 # VinUI: free, open source UI component library
 
-**63 accessible UI components in 8 styles, for HTML, React, Vue and Svelte.**<br>
+**63 accessible UI components in 9 styles, for HTML, React, Vue and Svelte.**<br>
 Copy them into your project with one command and own the code. MIT licensed.
 
 [![npm](https://img.shields.io/npm/v/@vinish/ui?label=%40vinish%2Fui&color=5b5bd6)](https://www.npmjs.com/package/@vinish/ui)
@@ -14,13 +14,13 @@ Copy them into your project with one command and own the code. MIT licensed.
 
 <br>
 
-<img src=".github/assets/vinui-styles.png" alt="The same VinUI sign-up form, stats card and switches shown in all 8 styles: Precision, Tonal, Bento, Tactile, Clay, Editorial, Terminal and Paper, in light and dark mode" width="100%">
+<img src=".github/assets/vinui-styles.png" alt="The same VinUI sign-up form, stats card and switches shown in all 9 styles: Precision, Tonal, Bento, Tactile, Clay, Editorial, Terminal and Paper, in light and dark mode" width="100%">
 
 </div>
 
 ## Why VinUI
 
-- 🎨 **8 styles, one set of components.** Precision, Tonal, Bento, Tactile, Clay, Editorial, Terminal and Paper. Switch the whole look by changing one attribute; your markup never changes.
+- 🎨 **9 styles, one set of components.** Precision, Tonal, Bento, Tactile, Clay, Editorial, Terminal, Paper and Glass. Switch the whole look by changing one attribute; your markup never changes.
 - 🧩 **63 components plus ready-made blocks.** Forms, data tables, charts, dialogs, menus, a date picker, a command palette and AI chat parts.
 - ⚛️ **HTML, React, Vue and Svelte.** The same components and the same markup in all four. Plain HTML needs just a stylesheet.
 - 📦 **You own the code.** The CLI copies components into your project, so you can change anything. `npx @vinish/ui diff` shows how your copy differs from the latest version.
@@ -68,6 +68,7 @@ Every style is a set of design tokens (colours, radii, shadows, fonts) plus a fe
 | **Editorial** | Serif headings, magazine-like type |
 | **Terminal** | Monospace, dashed frames, command-line feel |
 | **Paper** | Hand-drawn borders and handwritten headings |
+| **Glass** | Frosted, see-through panels over a colourful background |
 
 Try them all on the [Styles page](https://vinish.dev/ui/styles), or make and share your own theme with the [theme builder](https://vinish.dev/ui/create).
 
@@ -77,7 +78,7 @@ Try them all on the [Styles page](https://vinish.dev/ui/styles), or make and sha
 
 ## Components
 
-Every component works in all 8 styles, in light and dark mode, and in all four frameworks.
+Every component works in all 9 styles, in light and dark mode, and in all four frameworks.
 
 | Group | Components |
 | --- | --- |
@@ -112,7 +113,7 @@ See live examples in the [component gallery](https://vinish.dev/ui/components), 
 
 ## Contributing
 
-Issues and pull requests are welcome. The one rule: a component ships only when it works in all 8 styles, in light and dark, in every framework. See [CONTRIBUTING.md](CONTRIBUTING.md) to get started, and [MAINTAINING.md](MAINTAINING.md) for how the repository and website are built and released.
+Issues and pull requests are welcome. The one rule: a component ships only when it works in all 9 styles, in light and dark, in every framework. See [CONTRIBUTING.md](CONTRIBUTING.md) to get started, and [MAINTAINING.md](MAINTAINING.md) for how the repository and website are built and released.
 
 If VinUI saves you time, a ⭐ on GitHub helps other people find it.
 

@@ -1,7 +1,7 @@
 {
   "name": "vinui-monorepo",
   "private": true,
-  "description": "VinUI: a free, open-source UI component library for HTML, React, Vue and Svelte, with blocks and charts, in 8 styles.",
+  "description": "VinUI: a free, open-source UI component library for HTML, React, Vue and Svelte, with blocks and charts, in 9 styles.",
   "license": "MIT",
   "repository": {
     "type": "git",

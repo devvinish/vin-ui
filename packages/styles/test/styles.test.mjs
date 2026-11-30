@@ -8,8 +8,8 @@ const read = (p) => readFileSync(new URL(p, import.meta.url), "utf8");
 const base = read("../src/base.css");
 const components = Object.fromEntries(COMPONENTS.map((c) => [c, read(`../src/components/${c}.css`)]));
 
-test("there are exactly 8 styles and they are all valid", () => {
-  assert.equal(STYLES.length, 8);
+test("there are exactly 9 styles and they are all valid", () => {
+  assert.equal(STYLES.length, 9);
   assert.deepEqual(validateStyles(), []);
 });
 

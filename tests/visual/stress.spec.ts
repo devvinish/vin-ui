@@ -4,7 +4,7 @@ import { STYLE_IDS } from "@vinui/styles";
 
 /*
  * Stress form: a long form in a card with errors, disabled fields and hints (/ui/fixtures/stress/),
- * in all 8 styles × light/dark. Checks what a real form needs, then screenshots it with the
+ * in all 9 styles × light/dark. Checks what a real form needs, then screenshots it with the
  * keyboard focus on a field:
  *   - fields stand out from the card (a visible border, a different fill or an inset look),
  *   - keyboard focus shows a ring with at least 3:1 contrast against the card, on fields and buttons,

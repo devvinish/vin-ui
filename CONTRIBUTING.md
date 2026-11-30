@@ -4,7 +4,7 @@ Thanks for helping. VinUI has one rule that everything else follows from:
 
 ## The style contract
 
-**A component ships only when it works in all 8 styles, in light and dark, in every framework we support.**
+**A component ships only when it works in all 9 styles, in light and dark, in every framework we support.**
 
 That means:
 
@@ -19,7 +19,7 @@ That means:
 Everything is driven by `spec/<name>.json`, so a new component is just its own files:
 
 1. `spec/<name>.json`: props, every class it uses (`classes`), React parts, examples and accessibility notes.
-2. `packages/styles/src/components/<name>.css`, add `<name>` to `COMPONENTS` in `styles.mjs`, and a `tweaks.<name>` entry in all 8 styles.
+2. `packages/styles/src/components/<name>.css`, add `<name>` to `COMPONENTS` in `styles.mjs`, and a `tweaks.<name>` entry in all 9 styles.
 3. `packages/html/src/<name>/<example>.html` for each example in the spec.
 4. `packages/react/src/<name>.tsx`, export it from `src/index.ts`, and `packages/react/examples/<name>/<example>.tsx` for each example.
 5. Run `npm test`, `npm run build` and `npm run test:visual:update`, then check the 16 new screenshots before committing them.

@@ -1,7 +1,7 @@
 import { chromium } from "@playwright/test";
 import { readdirSync } from "node:fs";
 const OUT = process.argv[2];
-const STYLES = ["precision","tactile","clay","tonal","editorial","terminal","paper","bento"];
+const STYLES = ["precision","tactile","clay","tonal","editorial","terminal","paper","bento","glass"];
 const ONLY = process.argv[3]?.split(",");
 const PAGES = readdirSync(new URL("../../spec/", import.meta.url)).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)).filter((n) => !ONLY || ONLY.includes(n));
 const b = await chromium.launch();

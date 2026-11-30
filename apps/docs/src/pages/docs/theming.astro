@@ -2,9 +2,9 @@
 import Docs from "../../layouts/Docs.astro";
 import CodeBlock from "../../components/CodeBlock.astro";
 import { href } from "../../lib/site";
-const toc = [{ id: "root", text: "The theme root" }, { id: "accent", text: "Accent colour" }, { id: "options", text: "Options" }, { id: "files", text: "Theme files" }];
+const toc = [{ id: "root", text: "The theme root" }, { id: "accent", text: "Accent colour" }, { id: "options", text: "Options" }, { id: "glass", text: "Glass background" }, { id: "files", text: "Theme files" }];
 ---
-<Docs title="Theming" seoTitle="VinUI Theming: Styles, Accent Colour, Light and Dark · VinUI" description="How VinUI themes work: pick one of 8 styles, any accent colour, corners, font, grey tone, spacing, and light or dark mode, with a few data attributes." current="theming" toc={toc}>
+<Docs title="Theming" seoTitle="VinUI Theming: Styles, Accent Colour, Light and Dark · VinUI" description="How VinUI themes work: pick one of 9 styles, any accent colour, corners, font, grey tone, spacing, and light or dark mode, with a few data attributes." current="theming" toc={toc}>
   <div class="crumbs"><a href={href("/")}>VinUI</a><span>Theming</span></div>
   <h1 class="page-title">Theming</h1>
   <p class="page-lead">A theme is a style, an accent colour and a few options, set on one element. Every component reads the same tokens, so they all follow.</p>
@@ -22,7 +22,7 @@ const toc = [{ id: "root", text: "The theme root" }, { id: "accent", text: "Acce
       <table class="api">
         <thead><tr><th>Attribute</th><th>Values</th></tr></thead>
         <tbody>
-          <tr><td><code>data-vin-style</code></td><td>precision, tactile, clay, tonal, editorial, terminal, paper, bento</td></tr>
+          <tr><td><code>data-vin-style</code></td><td>precision, tactile, clay, tonal, editorial, terminal, paper, bento, glass</td></tr>
           <tr><td><code>data-vin-mode</code></td><td>light, dark (leave off for system)</td></tr>
           <tr><td><code>data-vin-radius</code></td><td>none, sm, md, lg, full</td></tr>
           <tr><td><code>data-vin-gray</code></td><td>slate, stone</td></tr>
@@ -32,6 +32,13 @@ const toc = [{ id: "root", text: "The theme root" }, { id: "accent", text: "Acce
         </tbody>
       </table>
     </div>
+
+    <h2 id="glass">Glass background</h2>
+    <p>Glass panels frost whatever is behind them, so the style needs something colourful underneath. Add <code>vin-stage</code> to <code>&lt;body&gt;</code> (or any section) to paint Glass's built-in background: soft colour blobs made from your accent, in light and dark.</p>
+    <CodeBlock title="HTML" lang="html" code={`<html data-vin-style="glass" style="--vin-accent: #5b5bd6">\n  <body class="vin-stage">…</body>\n</html>`} />
+    <p>To use your own image or gradient instead, set <code>--vin-glass-bg</code> to a <code>url(…)</code> or a gradient such as <code>linear-gradient(135deg, #ff9a8b, #6a82fb)</code>. It stays pinned to the window while the glass scrolls over it. A calm, not-too-busy image keeps text easiest to read.</p>
+    <CodeBlock title="CSS" lang="css" code={`:root {\n  --vin-glass-bg: url("/my-background.jpg");\n}`} />
+    <p>You can also skip <code>vin-stage</code> and give your page any background of its own: the panels blur it the same way.</p>
 
     <h2 id="files">Theme files</h2>
     <p>The Customize panel in the header exports your theme as <code>vin-theme.json</code> and saves named themes in your browser. Start a project from one:</p>

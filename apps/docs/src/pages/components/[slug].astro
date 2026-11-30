@@ -24,7 +24,7 @@ const reactImport = `import { ${[...spec.react.components, ...(spec.react.helper
 // Search engines show about 160 characters: the component's own description when it fits, else its first sentence.
 const lead = `Free, accessible ${spec.title} component for HTML, React, Vue and Svelte.`;
 const firstSentence = spec.description.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? spec.description;
-const metaDescription = [`${lead} ${spec.description}`, `${lead} ${firstSentence}`, `${lead} In 8 styles, light and dark. Copy the code or add it with the CLI.`].find((d) => d.length <= 160) ?? lead;
+const metaDescription = [`${lead} ${spec.description}`, `${lead} ${firstSentence}`, `${lead} In 9 styles, light and dark. Copy the code or add it with the CLI.`].find((d) => d.length <= 160) ?? lead;
 ---
 <Docs title={spec.title} seoTitle={`${spec.title} Component for HTML, React, Vue & Svelte · VinUI`} description={metaDescription} current={spec.name} toc={toc}>
   <div class="crumbs"><a href={href("/")}>VinUI</a><a href={href("/components/")}><span>Components</span></a><span>{spec.title}</span></div>

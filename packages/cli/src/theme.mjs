@@ -8,7 +8,7 @@
  * It is applied to ONE "theme root" element (usually <html>) as data attributes
  * plus a few CSS variables for the accent colour.
  */
-const STYLE_IDS = ["precision","tactile","clay","tonal","editorial","terminal","paper","bento"];
+const STYLE_IDS = ["precision","tactile","clay","tonal","editorial","terminal","paper","bento","glass"];
 const DEFAULT_STYLE = "precision";
 
 export const THEME_VERSION = 1;

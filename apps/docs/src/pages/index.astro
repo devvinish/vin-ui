@@ -17,7 +17,7 @@ const fw = [
   { title: "Svelte", lang: "svelte", code: `<script>\n  import Button from "$lib/components/vin/button.svelte";\n  import Input from "$lib/components/vin/input.svelte";\n</script>\n\n<Button variant="outline">Save</Button>\n<Input label="Email" type="email" />` },
 ];
 const features = [
-  { t: "Accessible by default", d: "Keyboard support, focus handling and ARIA in every component. Each one is checked against WCAG 2.2 AA in all 8 styles, light and dark." },
+  { t: "Accessible by default", d: "Keyboard support, focus handling and ARIA in every component. Each one is checked against WCAG 2.2 AA in all 9 styles, light and dark." },
   { t: "You own the code", d: "The CLI copies plain source files into your project. No runtime package to update, nothing hidden. Change anything." },
   { t: "Themes are tokens", d: "A style is a set of CSS variables. Switch style, accent, radius, font or density without touching markup." },
   { t: "Light and dark", d: "Every style has both modes, follows the system setting, and can be fixed to one." },
@@ -29,21 +29,21 @@ const faq = [
   { q: "Do I need Tailwind or another CSS framework?", a: "No. VinUI ships its own small CSS files. It works next to Tailwind or any other CSS if you already use one." },
   { q: "Which frameworks does it support?", a: "Plain HTML, React 18+, Vue 3.4+ and Svelte 5. The CLI detects your framework and adds the right files." },
   { q: "How do I update a component?", a: "Run npx @vinish/ui diff to see what changed upstream, then add the component again or merge the change by hand. Your edits stay yours." },
-  { q: "Can I make my own style?", a: "Start from any of the 8 styles and change the tokens: colours, radius, shadows, fonts and spacing. Customize in the header lets you try radius, grey tone, font and density live." },
+  { q: "Can I make my own style?", a: "Start from any of the 9 styles and change the tokens: colours, radius, shadows, fonts and spacing. Customize in the header lets you try radius, grey tone, font and density live." },
 ];
 const blockCount = BLOCKS.length;
 ---
-<Base title="VinUI" current="home" jsonLd={{ "@context": "https://schema.org", "@type": "SoftwareSourceCode", name: "VinUI", description: "Free, open-source UI component library for HTML, React, Vue and Svelte, in 8 styles.", url: "https://vinish.dev/ui/", codeRepository: "https://github.com/devvinish/vin-ui", license: "https://opensource.org/licenses/MIT", programmingLanguage: ["HTML", "CSS", "TypeScript"], isAccessibleForFree: true }}>
+<Base title="VinUI" current="home" jsonLd={{ "@context": "https://schema.org", "@type": "SoftwareSourceCode", name: "VinUI", description: "Free, open-source UI component library for HTML, React, Vue and Svelte, in 9 styles.", url: "https://vinish.dev/ui/", codeRepository: "https://github.com/devvinish/vin-ui", license: "https://opensource.org/licenses/MIT", programmingLanguage: ["HTML", "CSS", "TypeScript"], isAccessibleForFree: true }}>
   <main id="main">
     <section class="hero">
       <div class="container hero-grid">
         <div>
           <span class="pill">Free UI component library · MIT licensed</span>
-          <h1>One set of components. <span class="dim">8 styles. Any accent colour.</span></h1>
+          <h1>One set of components. <span class="dim">9 styles. Any accent colour.</span></h1>
           <p class="lead">A free, open-source UI library for HTML, React, Vue and Svelte: {ready.length} components, {blockCount} blocks and {CHARTS.length} charts. Pick a style in the header and everything on this site changes with it. Copy the code, or add it to your project with one command.</p>
           <div class="hero-cta">
             <a class="btn btn-primary" href={href("/components/button/")}>Browse components</a>
-            <a class="btn" href={href("/styles/")}>See all 8 styles</a>
+            <a class="btn" href={href("/styles/")}>See all 9 styles</a>
           </div>
           <div class="cmd" style="max-width:460px">
             <span class="p">$</span><code>npx @vinish/ui init</code>
@@ -165,8 +165,8 @@ const blockCount = BLOCKS.length;
 
     <section class="section" aria-labelledby="l-styles">
       <div class="container">
-        <span class="eyebrow">8 styles</span>
-        <h2 id="l-styles">Same components, eight different looks.</h2>
+        <span class="eyebrow">9 styles</span>
+        <h2 id="l-styles">Same components, nine different looks.</h2>
         <p>Each tile below is the same markup in a different style. Pick one for your project and every component follows.</p>
         <div class="style-tiles">
           {STYLES.map((st) => (
